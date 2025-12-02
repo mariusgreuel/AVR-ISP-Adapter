@@ -1,0 +1,7 @@
+.vs/
+.vscode/
+gerber/
+*-backups/
+*.sch-bak
+*.kicad_pcb-bak
+*.lck
